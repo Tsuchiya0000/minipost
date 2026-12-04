@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MINIPOST_DB: /app/var/minipost.sqlite
+    volumes:
+      - ./var:/app/var
+      - ./public/uploads:/app/public/uploads
