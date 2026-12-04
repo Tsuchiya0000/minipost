@@ -131,3 +131,7 @@ bash tests/smoke.sh   # HTTP の通し確認
 - Dockerfile / docker-compose.yml は同梱していますが、動作確認はできていません
 - Composer が使えない環境で作ったため、PHPUnit / PHPStan は未導入です
 
+- ## 捕捉
+- アプリ全体の設計、一部のコーディングや最適化・コメントアウトの追加をAIで書いてもらった部分があります。
+- `minipost/tests/unr.php` はすべてAIコーディング。
+
